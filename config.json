@@ -1,0 +1,7 @@
+{
+  "dataset": "export.csv",
+  "first_batch_cutoff": "2018-07-01",
+  "second_batch_cutoff": "2022-01-01",
+  "query_year": 2023,
+  "benchmark_repeats": 3
+}
